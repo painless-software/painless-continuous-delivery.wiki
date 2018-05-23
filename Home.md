@@ -29,6 +29,13 @@ Test Runners
 | [pytest](https://docs.pytest.org/) | Python | MIT |
 | [behave](https://behave.readthedocs.io/) | Python | MIT |
 
+Dependency Management
+---------------------
+
+| Tool | Technology | License  |
+|------|------------|----------|
+| [pyup](https://github.com/pyupio/pyup) | Python | MIT |
+
 Worth Investigating
 -------------------
 
