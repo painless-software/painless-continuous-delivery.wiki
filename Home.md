@@ -27,4 +27,4 @@ Test Runners
 | Tool | Technology | License  |
 |------|------------|----------|
 | [pytest](https://docs.pytest.org/) | Python | MIT |
-| [Behave](https://behave.readthedocs.io/) | Python | MIT |
+| [behave](https://behave.readthedocs.io/) | Python | MIT |
