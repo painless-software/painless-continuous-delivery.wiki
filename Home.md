@@ -28,3 +28,8 @@ Test Runners
 |------|------------|----------|
 | [pytest](https://docs.pytest.org/) | Python | MIT |
 | [behave](https://behave.readthedocs.io/) | Python | MIT |
+
+Worth Investigating
+-------------------
+
+- [Auto DevOps](https://git.vshn.net/help/topics/autodevops/index.md)
