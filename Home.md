@@ -35,6 +35,7 @@ Dependency Management
 | Tool | Technology | License  |
 |------|------------|----------|
 | [pyup](https://github.com/pyupio/pyup) | Python | MIT |
+| [Dependabot](https://dependabot.com/) | generic/multi | non-free |
 
 Worth Investigating
 -------------------
