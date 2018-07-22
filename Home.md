@@ -35,6 +35,7 @@ Dependency Management
 | Tool | Technology | License  |
 |------|------------|----------|
 | [pyup](https://github.com/pyupio/pyup) | Python | MIT |
+| [Renovate](https://renovatebot.com/) | generic/multi | AGPL |
 | [Dependabot](https://dependabot.com/) | generic/multi | non-free |
 | [requires.io](https://requires.io/) | Python | proprietary |
 
