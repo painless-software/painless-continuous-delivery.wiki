@@ -42,4 +42,5 @@ Dependency Management
 Worth Investigating
 -------------------
 
-- [Auto DevOps](https://git.vshn.net/help/topics/autodevops/index.md)
+- [Auto DevOps](https://docs.gitlab.com/ee/topics/autodevops/) (GitLab)
+- [Kubernetes YAML Generator](https://k8syaml.com/) (Octopus)
